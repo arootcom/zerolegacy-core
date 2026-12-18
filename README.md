@@ -17,7 +17,7 @@
 Проект подключает репозиторий как submodule и связывает с ним путь `docs/protocol/` символической ссылкой — тогда все внутренние ссылки протокола работают без изменений. Подробно — в [protocol/readme.md](protocol/readme.md), раздел «Как подключить проект». Кратко:
 
 ```bash
-git submodule add -b stable git@gitlab.clearwayintegration.com:rnd/zerolegacy/zerolegacy-core.git external/zerolegacy-core
+git submodule add -b stable git@github.com:arootcom/zerolegacy-core.git external/zerolegacy-core
 ln -s ../external/zerolegacy-core/protocol docs/protocol
 git add docs/protocol
 ```

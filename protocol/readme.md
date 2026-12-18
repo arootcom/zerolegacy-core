@@ -56,7 +56,7 @@
 1. Подключите репозиторий протокола как submodule, отслеживая ветку `stable`, и свяжите с ним путь протокола:
 
    ```bash
-   git submodule add -b stable git@gitlab.clearwayintegration.com:rnd/zerolegacy/zerolegacy-core.git external/zerolegacy-core
+   git submodule add -b stable git@github.com:arootcom/zerolegacy-core.git external/zerolegacy-core
    ln -s ../external/zerolegacy-core/protocol docs/protocol
    git add docs/protocol
    ```
